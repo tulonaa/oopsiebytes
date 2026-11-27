@@ -464,7 +464,8 @@ nav.top,.mnav{display:none!important}
 .mark{width:34px;height:34px;border-radius:10px;background:var(--grad);display:grid;place-items:center;color:#fff;font:700 20px/1 Inter,sans-serif;box-shadow:0 0 18px rgba(90,140,240,.35);flex:none;transform:rotate(-6deg);transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .brand:hover .mark{transform:rotate(6deg) scale(1.06)}
 .brand .logo{font-size:25px}
-.hero3 h1{font-size:clamp(50px,8.2vw,112px)!important;max-width:12ch;margin:0 auto;line-height:1!important}
+.hero3 h1{font-size:clamp(34px,7vw,100px)!important;max-width:none!important;margin:0 auto;line-height:1.04!important}
+.hero3 h1 .hln{display:block;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -607,7 +608,7 @@ function home(){
   return `
 <header class="hero3" id="top"><div>
   <div class="eye3">An independent tech publication</div>
-  <h1>The internet is weird. <i>We write about it.</i></h1>
+  <h1><span class="hln">The internet is weird.</span> <span class="hln"><i>We write about it.</i></span></h1>
   <p class="sub3">From WordPress plugins and AI tools to SaaS platforms, hosting, and Shopify. Join curious readers getting the digital stuff worth knowing about, minus the noise.</p>
   <form class="nl-f hf" data-nl><label class="sr" for="nlh">Email address</label><input id="nlh" type="email" required placeholder="Your email"><button class="pill">Get the bytes</button></form>
   <div class="fine" aria-live="polite">One email a week. Unsubscribe anytime.</div>
